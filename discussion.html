@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Discussion Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; font-family: sans-serif; }
+    .parent { display: flex; height: 100%; }
+    .child, .child1 { width: 50%; height: 100%; border: 2px solid black; }
+    .child { background-color: #008080; overflow-y: auto; }
+    .child1 { display: none; background-color: #f0f0f0; }
+    .pubj {
+      background-color: white; margin: 10px 35px; padding: 10px;
+      border-radius: 8px; cursor: pointer;
+    }
+    .ass { border: 2px solid black; overflow-x: auto; height: 100px; width: 100%; }
+    .response { background-color: #008080; }
+    .first, .second 
+    
+    { display: none; padding: 10px; }
+    textarea, input[type="text"] 
+    { width: 100%; margin: 10px 0; }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center; background-color:#008080; height: 50px; margin:0;">Discussion Portal</h1>
+  <div class="parent">
+    <div class="child">
+      <button id="bt1">New</button>
+      <div id="ul"></div>
+    </div>
+    <div class="child1">
+      <div class="first">
+        <h2>Welcome to Discussion Portal</h2>
+        <p>Enter a subject and question to get started</p>
+        <input type="text" id="free" placeholder="Enter subject" />
+        <textarea id="fire" placeholder="Enter question" rows="5"></textarea>
+        <button id="bt2">Submit</button>
+      </div>
+      <div class="second">
+        <h2 id="para1"></h2>
+        <p id="para2"></p>
+        <h3>Responses</h3>
+        <div class="ass"></div>
+        <h3>Add response</h3>
+        <input type="text" id="responseid" placeholder="Your Name" />
+        <textarea id="comment" placeholder="Enter comment" rows="3"></textarea>
+        <button id="as0">Resolve</button>
+        <button id="bt3">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
